@@ -1,0 +1,24 @@
+# edge-text-select-guard
+
+> 文档索引与机器可读入口：内容契约、类型化关系、证据与新鲜度。
+> 生成文件，勿手改。
+
+## Core
+
+- [README](./README.md)
+- [文档索引](./docs/index.md)
+- [使用说明](./docs/usage.md)
+
+## By type
+
+### how-to
+
+- [使用说明](./docs/usage.md) — 校验命令、新页清单与常见报错处理。
+
+### reference
+
+- [文档索引](./docs/index.md) — edge-text-select-guard 的人工导航；生成索引见 _generated/index.md。
+
+### explanation
+
+- [为什么拖选越界会关闭弹窗](./docs/原理.md) — 浏览器把跨元素的 click 派发给按下与松开目标的最近公共祖先，弹窗库据此判定为点击遮罩。
