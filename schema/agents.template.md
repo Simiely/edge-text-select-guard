@@ -1,6 +1,6 @@
 # AGENTS.md · edge-text-select-guard 项目规则
 
-> 📌 **文档基线**：2026-12-18（`initial`）—— 从 knowledge-base 新项目模板创建
+> 📌 **文档基线**：2026-12-18（`e1ee881`）—— 四件套与扩展源码首版对齐
 > **更新文档/代码后，请更新此行**（日期 + 新 commit hash），并在 CHANGELOG 追加版本
 
 本仓库是 edge-text-select-guard。回答相关问题前先读这份，再读 [docs/index.md](docs/index.md)。
